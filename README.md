@@ -2,26 +2,15 @@
 
 **Ahmed Abdu and Redhwan Algabri** · January 2021 – September 2026 · **37 primary studies**
 
-[Study index](#study-index) · [Selection workbook](SLR_Studies_Selections_process.xlsx) · [Excel catalogue](data/studies.xlsx) · [CSV](data/studies.csv) · [Review protocol](docs/protocol.md) · [Analysis notebook](notebooks/survey.ipynb)
+[Study index](#study-index) · [Selection workbook](SLR_Studies_Selections_process.xlsx) · [Excel catalogue](data/studies.xlsx) · [CSV](data/studies.csv) · [Review protocol](docs/protocol.md)
 
-The survey examines how language models predict defects in code and changes. It distinguishes within-project (WPDP), cross-project (CPDP) and just-in-time (JIT) prediction. The study index links each paper to its reference number in Table 2.
+## Survey scope
 
-![Annual study counts by architecture group](figures/publications.png)
-
-## Reading the evidence
-
-| Question | Survey sections | What the evidence shows |
-|---|---|---|
-| Which models and adaptation strategies appear most often? | 3.1, 3.2, 3.6 | 22 studies use encoder-only models as their architecture group. Across all groups, 30 use full fine-tuning. |
-| How are models evaluated? | 3.3–3.5 | 21 studies fall under WPDP, 13 under CPDP and 14 under JIT. These categories overlap. |
-| When do language models help? | 3.7 | The input, baseline and evaluation split affect how much of a gain can be attributed to the model. 23 studies use hybrid designs. |
-| What remains open? | 4–5 | Broader benchmarks, reproducible splits and evaluation under realistic inspection budgets are priorities. |
-
-![Counts for scenarios and adaptation methods](figures/methods.png)
+The survey covers 37 primary studies on language models for software defect prediction. Thirty were published between 2021 and 2025, and seven were published in 2026 through the September search date.
 
 ## Study index
 
-Each title opens a Google Scholar title search. The [CSV](data/studies.csv) includes the full citations. The 2026 count covers the search period through September.
+Each title opens a Google Scholar title search. The [CSV](data/studies.csv) includes the full citations. The scenario labels follow Table 2. Section 3.3 notes that references 32–34 do not document a same-project split despite their WPDP classification.
 
 [2026 (7)](#2026)  · [2025 (13)](#2025)  · [2024 (10)](#2024)  · [2023 (4)](#2023)  · [2022 (2)](#2022)  · [2021 (1)](#2021)
 
@@ -91,13 +80,3 @@ Ref. | Study | Architecture group | Scenario
 Ref. | Study | Architecture group | Scenario
 ---:|---|---|---
 36 | [An empirical study on software defect prediction using CodeBERT model](https://scholar.google.com/scholar?q=%22An%20empirical%20study%20on%20software%20defect%20prediction%20using%20CodeBERT%20model%22) | Encoder-only | WPDP, CPDP
-
-## Reproduce the charts
-
-Install the packages with `python -m pip install -r requirements.txt` from the repository root. Run `jupyter notebook notebooks/survey.ipynb` and execute all cells. The notebook reads the CSV, checks the survey totals and writes both PNG files to the figures directory. These charts summarize Table 2. They do not rerun the primary studies.
-
-## Citation
-
-Abdu, Ahmed, and Redhwan Algabri. *Recent Advances in Language Models for Software Defect Prediction: A Survey*. Manuscript.
-
-For corrections, [open an issue](https://github.com/ahmedabd39/LMSDPSurvey/issues/new) with the reference number, field and supporting source. Keep post-cutoff studies separate from the 37-study corpus.
