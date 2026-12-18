@@ -38,7 +38,7 @@ Scores were yes (1), partly (0.5) or no (0). Items 1–4 each required a full po
 
 ## Reading the catalogue
 
-The Excel and CSV files contain selected Table 2 fields joined to the manuscript bibliography by reference number. Titles link to searches. Citations follow the supplied revision and have not been independently verified against publishers. The catalogue excludes model lists, dataset names and metric lists. Consult Table 2 for those fields.
+The Excel and CSV files contain selected Table 2 fields joined to the manuscript bibliography by reference number. Titles link to searches. Citations follow the supplied revision and have not been independently verified against publishers. 
 
 - **Group** assigns one category per study. Multi-model comparisons count once even if they evaluate multiple architectures.
 - **WPDP, CPDP, JIT** identify within-project, cross-project and just-in-time prediction. References 32–34 retain the survey's descriptive WPDP classification. A same-project split is unconfirmed for these studies.
