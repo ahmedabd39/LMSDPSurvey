@@ -16,8 +16,8 @@ AND
 
 | Stage | Entered | Removed | Retained |
 |---|---:|---:|---:|
-| DOI and normalized-title deduplication | 1,193 | 182 | 1,011 |
-| Title, abstract and keyword screening | 1,011 | 842 | 169 |
+| DOI and normalized-title deduplication | 1,193 | 387 | 806 |
+| Title, abstract and keyword screening | 806 | 637 | 169 |
 | Full-text eligibility | 169 | 107 | 62 |
 | Quality assessment | 62 | 25 | 37 |
 
