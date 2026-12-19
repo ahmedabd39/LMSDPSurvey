@@ -2,7 +2,7 @@
 
 **Ahmed Abdu and Redhwan Algabri** · January 2021 – September 2026 · **37 primary studies**
 
-[Study index](#study-index) · [Selection workbook](SLR_Studies_Selections_process.xlsx) · [Extraction catalogue](data/Table_2_Extraction.xlsx) · [CSV](data/studies.csv) · [Review protocol](docs/protocol.md)
+[Study index](#study-index) · [Extraction catalogue](data/Table_2_Extraction.xlsx) · [CSV](data/studies.csv) · [Review protocol](docs/protocol.md)
 
 ## Survey scope
 
