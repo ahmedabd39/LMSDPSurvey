@@ -1,10 +1,10 @@
 # Review protocol and data guide
 
-[Study index](../README.md#study-index) · [Selection workbook](../SLR_Studies_Selections_process.xlsx)
+[Study index](../README.md#study-index) 
 
 ## Search
 
-Section 1.2 reports a January 2021–September 2026 search across IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink, Web of Science and Scopus. The authors adapted this query to each interface and searched titles, abstracts and keywords where supported. ScienceDirect results from shorter queries were merged and deduplicated.
+Section 1.2 reports a January 2021–September 2026 search across IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink, and Web of Science.  Additional searches were conducted using Google Scholar and other academic search engines. The authors adapted this query to each interface and searched titles, abstracts, and keywords where supported. ScienceDirect results from shorter queries were merged and deduplicated.
 
 ```text
 ("software defect prediction" OR "defect prediction" OR "just-in-time defect prediction" OR "SDP")
