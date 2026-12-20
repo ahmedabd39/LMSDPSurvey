@@ -42,12 +42,12 @@ Ref. | Study | Architecture group | Scenario
 142 | [LLM4SDP: Large language models for software defect prediction](https://scholar.google.com/scholar?q=%22LLM4SDP%3A%20Large%20language%20models%20for%20software%20defect%20prediction%22) | Decoder-only | CPDP
 143 | [Fine-tuned large language models in software defect prediction](https://scholar.google.com/scholar?q=%22Fine-tuned%20large%20language%20models%20in%20software%20defect%20prediction%22) | Decoder-only | WPDP
 144 | [LLMs for defect prediction in evolving datasets: emerging results and future directions](https://scholar.google.com/scholar?q=%22LLMs%20for%20defect%20prediction%20in%20evolving%20datasets%3A%20emerging%20results%20and%20future%20directions%22) | Multi-model | WPDP
-33 | [Code smell-guided prompting for LLM-based defect prediction in Ansible scripts](https://scholar.google.com/scholar?q=%22Code%20smell-guided%20prompting%20for%20LLM-based%20defect%20prediction%20in%20Ansible%20scripts%22) | Multi-model | WPDP
 
 ### 2024
 
 Ref. | Study | Architecture group | Scenario
 ---:|---|---|---
+33 | [Code smell-guided prompting for LLM-based defect prediction in Ansible scripts](https://scholar.google.com/scholar?q=%22Code%20smell-guided%20prompting%20for%20LLM-based%20defect%20prediction%20in%20Ansible%20scripts%22) | Multi-model | WPDP
 153 | [Enriching the semantic representation of the source code with natural language-based features from comments for improving the performance of software defect prediction](https://scholar.google.com/scholar?q=%22Enriching%20the%20semantic%20representation%20of%20the%20source%20code%20with%20natural%20language-based%20features%20from%20comments%20for%20improving%20the%20performance%20of%20software%20defect%20prediction%22) | Encoder-only | WPDP
 154 | [JIT-Smart: A multi-task learning framework for just-in-time defect prediction and localization](https://scholar.google.com/scholar?q=%22JIT-Smart%3A%20A%20multi-task%20learning%20framework%20for%20just-in-time%20defect%20prediction%20and%20localization%22) | Encoder-only | CPDP, JIT
 155 | [bjcnet: A contrastive learning-based framework for software defect prediction](https://scholar.google.com/scholar?q=%22bjcnet%3A%20A%20contrastive%20learning-based%20framework%20for%20software%20defect%20prediction%22) | Encoder-only | WPDP
@@ -58,6 +58,7 @@ Ref. | Study | Architecture group | Scenario
 32 | [Parameter-efficient multi-classification software defect detection method based on pre-trained LLMs](https://scholar.google.com/scholar?q=%22Parameter-efficient%20multi-classification%20software%20defect%20detection%20method%20based%20on%20pre-trained%20LLMs%22) | Encoder–decoder | WPDP
 165 | [Ada4DP: Adversarial enhanced dual-attentive aggregation learning for defect prediction](https://scholar.google.com/scholar?q=%22Ada4DP%3A%20Adversarial%20enhanced%20dual-attentive%20aggregation%20learning%20for%20defect%20prediction%22) | Encoder–decoder | WPDP, CPDP
 166 | [Parameter-efficient fine-tuning of pre-trained code models for just-in-time defect prediction](https://scholar.google.com/scholar?q=%22Parameter-efficient%20fine-tuning%20of%20pre-trained%20code%20models%20for%20just-in-time%20defect%20prediction%22) | Multi-model | JIT
+
 
 ### 2023
 
