@@ -12,7 +12,7 @@ The survey covers 37 primary studies on language models for software defect pred
 
 Each title opens a Google Scholar title search. The [CSV](data/studies.csv) includes the full citations. The scenario labels follow Table 2. Section 3.3 notes that references 32–34 do not document a same-project split despite their WPDP classification.
 
-[2026 (7)](#2026)  · [2025 (13)](#2025)  · [2024 (10)](#2024)  · [2023 (4)](#2023)  · [2022 (2)](#2022)  · [2021 (1)](#2021)
+[2026 (7)](#2026)  · [2025 (12)](#2025)  · [2024 (11)](#2024)  · [2023 (4)](#2023)  · [2022 (2)](#2022)  · [2021 (1)](#2021)
 
 ### 2026
 
