@@ -29,7 +29,7 @@ Exclusions covered other primary tasks, approaches without a pretrained LM, seco
 
 Scores were yes (1), partly (0.5) or no (0). Items 1–4 each required a full point.
 
-1. Is defect prediction the main task and is the scenario explicit?
+1. Is software defect prediction the primary task of the study?
 2. Are the model and adaptation method specified?
 3. Are the dataset, programming language and prediction level identified?
 4. Is at least one standard quantitative prediction metric reported?
